@@ -163,13 +163,15 @@ test('menor de 18 años: no se presenta una prioridad de adultos', skip, async (
 test('análisis de texto: nada puntúa hasta confirmar; el texto no se guarda', skip, async () => {
   const {page, errors} = await open();
   await page.click('#preDetails > summary');
-  await page.fill('#preText', 'Paciente embarazada. <img src=x onerror="window.__xss=1">');
-  await page.click('#analyzeBtn');
-  await page.waitForSelector('.pre-row');
+  await page.fill('.cmo-xp__text', 'Paciente embarazada. <img src=x onerror="window.__xss=1">');
+  await page.click('[data-xp="analyze"]');
+  await page.waitForSelector('[data-xp-row]');
   assert.equal(await page.evaluate(() => window.__xss), undefined);
+  assert.equal(await page.inputValue('.cmo-xp__text'), '', 'el texto clínico se borra tras el análisis');
   assert.equal(await page.locator('select[data-var="situacion_reproductiva"]').inputValue(), '', 'analizar no rellena el cuestionario');
-  await page.locator('[data-confirm]').first().click();
+  await page.locator('[data-xp-row="situacion_reproductiva"] [data-xp-accept]').click();
   assert.notEqual(await page.locator('select[data-var="situacion_reproductiva"]').inputValue(), '');
+  assert.match(await page.locator('[data-xp-row="situacion_reproductiva"]').textContent(), /Confirmada/, 'el panel conserva su estado tras redibujar la aplicación');
   assert.ok(!(await page.evaluate(() => JSON.stringify({...localStorage}))).includes('embarazada'), 'el texto pegado no se guarda');
   assert.deepEqual(errors, []);
 });
