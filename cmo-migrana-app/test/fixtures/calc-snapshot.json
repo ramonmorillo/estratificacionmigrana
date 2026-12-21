@@ -1,0 +1,172 @@
+{
+ "D01": {
+  "total": 3,
+  "level": 3,
+  "automatic": null
+ },
+ "D02": {
+  "total": 1,
+  "level": 3,
+  "automatic": null
+ },
+ "D03": {
+  "total": 0,
+  "level": 3,
+  "automatic": null
+ },
+ "D04": {
+  "total": 1,
+  "level": 3,
+  "automatic": null
+ },
+ "D05": {
+  "total": 0,
+  "level": 3,
+  "automatic": null
+ },
+ "D06": {
+  "total": 1,
+  "level": 3,
+  "automatic": null
+ },
+ "D07": {
+  "total": 0,
+  "level": 3,
+  "automatic": null
+ },
+ "D08": {
+  "total": 3,
+  "level": 3,
+  "automatic": null
+ },
+ "D09": {
+  "total": 0,
+  "level": 3,
+  "automatic": null
+ },
+ "D10": {
+  "total": 2,
+  "level": 3,
+  "automatic": null
+ },
+ "D11": {
+  "total": 0,
+  "level": 3,
+  "automatic": null
+ },
+ "D12": {
+  "total": 2,
+  "level": 3,
+  "automatic": null
+ },
+ "E01": {
+  "total": 21,
+  "level": 1,
+  "automatic": null
+ },
+ "E02": {
+  "total": 0,
+  "level": 3,
+  "automatic": null
+ },
+ "E03": {
+  "total": 1,
+  "level": 1,
+  "automatic": 1
+ },
+ "E04": {
+  "total": 0,
+  "level": 1,
+  "automatic": 1
+ },
+ "E05": {
+  "total": 0,
+  "level": 3,
+  "automatic": null
+ },
+ "E06": {
+  "total": 0,
+  "level": 3,
+  "automatic": null
+ },
+ "E07": {
+  "total": 0,
+  "level": 3,
+  "automatic": null
+ },
+ "E08": {
+  "total": 2,
+  "level": 3,
+  "automatic": null
+ },
+ "E09": {
+  "total": 0,
+  "level": 3,
+  "automatic": null
+ },
+ "E10": {
+  "total": 0,
+  "level": 3,
+  "automatic": null
+ },
+ "E11": {
+  "total": 0,
+  "level": 3,
+  "automatic": null
+ },
+ "E12": {
+  "total": 0,
+  "level": 3,
+  "automatic": null
+ },
+ "E13": {
+  "total": 0,
+  "level": 3,
+  "automatic": null
+ },
+ "E14": {
+  "total": 0,
+  "level": 3,
+  "automatic": null
+ },
+ "E15": {
+  "total": 0,
+  "level": 3,
+  "automatic": null
+ },
+ "E16": {
+  "total": 0,
+  "level": 3,
+  "automatic": null
+ },
+ "E17": {
+  "total": 0,
+  "level": 3,
+  "automatic": null
+ },
+ "E18": {
+  "total": 0,
+  "level": 3,
+  "automatic": null
+ },
+ "E19": {
+  "total": 1,
+  "level": 3,
+  "automatic": null
+ },
+ "E20": {
+  "total": 0,
+  "level": 3,
+  "automatic": null
+ },
+ "E21": {
+  "total": 2,
+  "level": 1,
+  "automatic": 1
+ },
+ "E22": {
+  "total": 0,
+  "level": 3,
+  "automatic": null
+ }
+}
